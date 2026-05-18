@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AGN Marketing | Premium Digital Marketing Agency</title>
+    <meta name="description" content="AGN Marketing - Top performing digital marketing agency specializing in Meta Ads, Google Ads, YouTube Ads & Instagram Ads. Get 3-5x ROAS!">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            900: '#0A192F',
+                            800: '#112240',
+                            700: '#1B2E4B',
+                            600: '#233554'
+                        },
+                        electric: '#00D2FF',
+                        gold: '#FFD700'
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #00D2FF 0%, #FFD700 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+    </style>
+</head>
+<body class="bg-navy-900 text-white font-sans">
+
+    <!-- ==================== NAVIGATION ==================== -->
+    <nav class="fixed w-full z-50 bg-navy-900/95 backdrop-blur-md border-b border-navy-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="#" class="text-2xl font-black tracking-wider">
+                        <span class="text-electric">AGN</span><span class="text-white">MARKETING</span>
+                    </a>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-300 hover:text-electric transition">Home</a>
+                    <a href="#services" class="text-gray-300 hover:text-electric transition">Services</a>
+                    <a href="#process" class="text-gray-300 hover:text-electric transition">Process</a>
+                    <a href="#pricing" class="text-gray-300 hover:text-electric transition">Pricing</a>
+                    <a href="#contact" class="text-gray-300 hover:text-electric transition">Contact</a>
+                    <a href="https://wa.me/923010504572?text=Hi%20AGN%20Marketing,%20I%20want%20to%20grow%20my%20business!" 
+                       class="bg-electric text-navy-900 font-bold px-5 py-2.5 rounded-full hover:bg-white transition flex items-center gap-2">
+                        <i class="fab fa-whatsapp"></i> Get Free Audit
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuBtn" class="md:hidden text-white text-2xl">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-navy-800 border-t border-navy-700">
+            <div class="px-4 py-4 space-y-3">
+                <a href="#home" class="block text-gray-300 hover:text-electric py-2">Home</a>
+                <a href="#services" class="block text-gray-300 hover:text-electric py-2">Services</a>
+                <a href="#process" class="block text-gray-300 hover:text-electric py-2">Process</a>
+                <a href="#pricing" class="block text-gray-300 hover:text-electric py-2">Pricing</a>
+                <a href="#contact" class="block text-gray-300 hover:text-electric py-2">Contact</a>
+                <a href="https://wa.me/923010504572?text=Hi%20AGN%20Marketing,%20I%20want%20to%20grow%20my%20business!" 
+                   class="block text-electric font-semibold py-2">
+                    <i class="fab fa-whatsapp mr-2"></i>Get Free Audit →
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="bg-gradient-to-br from-navy-900 to-navy-800 text-white py-20 md:py-32 px-6">
+        <div class="container mx-auto max-w-5xl text-center">
+            <div class="inline-flex items-center bg-electric/10 text-electric px-4 py-2 rounded-full text-sm font-medium mb-6">
+                <i class="fas fa-rocket mr-2"></i>#1 Performance Marketing Agency
+            </div>
+            
+            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight mb-6 leading-tight">
+                Scale Your Business With <span class="gradient-text">High-Converting Ads</span>
+            </h1>
+            <p class="text-lg md:text-xl text-slate-300 max-w-3xl mx-auto mb-10">
+                AGN Marketing engineers data-driven Meta, Google, YouTube & Instagram ad campaigns to scale your business. We don't just generate clicks—we deliver qualified leads and real revenue.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="#contact" class="w-full sm:w-auto bg-electric hover:bg-cyan-400 text-navy-900 font-bold px-8 py-4 rounded-lg text-lg transition shadow-lg shadow-cyan-500/20 text-center">
+                    Start Growing Today
+                </a>
+                <a href="https://wa.me/923010504572?text=Hi%20AGN%20Marketing,%20I%20want%20to%20grow%20my%20business%20with%20paid%20ads." target="_blank" 
+                   class="w-full sm:w-auto border border-slate-400 hover:border-electric hover:text-electric px-8 py-4 rounded-lg text-lg font-medium transition text-center flex items-center justify-center gap-2">
+                    <i class="fab fa-whatsapp text-xl"></i> Talk to Expert
+                </a>
+            </div>
+            
+            <!-- Trust Stats -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-16 max-w-3xl mx-auto">
+                <div class="text-center">
+                    <p class="text-3xl md:text-4xl font-bold text-electric">$50M+</p>
+                    <p class="text-slate-400 text-sm">Ad Spend Managed</p>
+                </div>
+                <div class="text-center">
+                    <p class="text-3xl md:text-4xl font-bold text-electric">500+</p>
+                    <p class="text-slate-400 text-sm">Clients Served</p>
+                </div>
+                <div class="text-center">
+                    <p class="text-3xl md:text-4xl font-bold text-electric">4.5x</p>
+                    <p class="text-slate-400 text-sm">Average ROAS</p>
+                </div>
+                <div class="text-center">
+                    <p class="text-3xl md:text-4xl font-bold text-electric">24/7</p>
+                    <p class="text-slate-400 text-sm">Support Available</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SERVICES SECTION ==================== -->
+    <section id="services" class="py-20 px-6 bg-navy-800">
+        <div class="container mx-auto max-w-5xl text-center">
+            <span class="text-sm font-bold uppercase tracking-widest text-electric bg-electric/10 px-3 py-1 rounded">Our Services</span>
+            <h2 class="text-3xl md:text-4xl font-bold mt-4 mb-4">Premium Ad Campaigns</h2>
+            <p class="text-slate-400 mb-16 max-w-2xl mx-auto">We specialize in all major ad platforms to maximize your reach and ROI.</p>
+            
+            <div class="grid md:grid-cols-2 gap-8 text-left">
+                <!-- META ADS -->
+                <div class="glass-card rounded-2xl p-8 service-card transition-all duration-300 border-t-4 border-blue-600">
+                    <div class="flex items-center mb-4">
+                        <div class="w-16 h-16 bg-blue-600/20 rounded-2xl flex items-center justify-center mr-4">
+                            <i class="fab fa-meta text-3xl text-blue-500"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold">Meta Ads</h3>
+                            <p class="text-slate-400 text-sm">Facebook & Instagram</p>
+                        </div>
+                    </div>
+                    <p class="text-slate-300 mb-4">Target your ideal customers on the world's largest social platforms with laser-targeted campaigns.</p>
+                    <ul class="space-y-2 text-slate-300 text-sm">
+                        <li><i class="fas fa-check text-blue-500 mr-2"></i>Facebook Feed Ads</li>
+                        <li><i class="fas fa-check text-blue-500 mr-2"></i>Instagram Stories & Reels</li>
+                        <li><i class="fas fa-check text-blue-500 mr-2"></i>Audience Network</li>
+                        <li><i class="fas fa-check text-blue-500 mr-2"></i>Messenger Ads</li>
+                        <li><i class="fas fa-check text-blue-500 mr-2"></i>Retargeting Campaigns</li>
+                    </ul>
+                </div>
+                
+                <!-- GOOGLE ADS -->
+                <div class="glass-card rounded-2xl p-8 service-card transition-all duration-300 border-t-4 border-yellow-500">
+                    <div class="flex items-center mb-4">
+                        <div class="w-16 h-16 bg-yellow-500/20 rounded-2xl flex items-center justify-center mr-4">
+                            <i class="fab fa-google text-3xl text-yellow-500"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold">Google Ads</h3>
+                            <p class="text-slate-400 text-sm">Search & Display</p>
+                        </div>
+                    </div>
+                    <p class="text-slate-300 mb-4">Capture high-intent traffic the moment customers search for your products or services.</p>
+                    <ul class="space-y-2 text-slate-300 text-sm">
+                        <li><i class="fas fa-check text-yellow-500 mr-2"></i>Search Campaigns</li>
+                        <li><i class="fas fa-check text-yellow-500 mr-2"></i>Display Ads</li>
+                        <li><i class="fas fa-check text-yellow-500 mr-2"></i>Shopping Ads</li>
+                        <li><i class="fas fa-check text-yellow-500 mr-2"></i>Performance Max</li>
+                        <li><i class="fas fa-check text-yellow-500 mr-2"></i>Remarketing</li>
+                    </ul>
+                </div>
+                
+                <!-- YOUTUBE ADS -->
+                <div class="glass-card rounded-2xl p-8 service-card transition-all duration-300 border-t-4 border-red-600">
+                    <div class="flex items-center mb-4">
+                        <div class="w-16 h-16 bg-red-600/20 rounded-2xl flex items-center justify-center mr-4">
+                            <i class="fab fa-youtube text-3xl text
